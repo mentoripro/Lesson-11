@@ -1,0 +1,92 @@
+@media (max-width: 700px){
+    .video_block{
+        display: none;
+    }
+    .main_block .container{
+        width: 95%;
+    }
+    .main_block .container header menu {
+        display: none;
+    }
+    .main_block .container header aside{
+        display: none;
+    }
+    .main_block .container header .sp{
+        width: 27px;
+        height: 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        justify-content: space-between;
+    }
+    .main_block .container header .sp nav:nth-child(1){
+        width: 100%;
+        height: 3px;
+        background: var(--light-text);
+    }
+    .main_block .container header .sp nav:nth-child(2){
+        width: 80%;
+        height: 3px;
+        background: var(--light-text);
+    }
+    .main_block .container header .sp nav:nth-child(3){
+        width: 60%;
+        height: 3px;
+        background: var(--light-text);
+    }
+    .main_block .container .intro {
+        width: 100%;
+        transform: translateY(0px);
+    }
+    .main_block .container .intro h1 {
+        font-weight: 400;
+        font-size: 48px;
+        line-height: 115%;
+        letter-spacing: 0em;
+        text-align: center;
+        color: var(--light-text);
+    }
+    .main_block .container .intro p {
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 28px;
+        line-height: 143%;
+        letter-spacing: 0.01em;
+        text-align: center;
+        color: var(--light-text);
+    }
+    .features_block .container{
+        width: 95%;
+    }
+    .features_block .container h1{
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 48px;
+        line-height: 115%;
+        letter-spacing: 0em;
+        text-align: center;
+        color: var(--text);
+    }
+    .features_block .container h2{
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 28px;
+        line-height: 143%;
+        letter-spacing: 0.01em;
+        text-align: center;
+        color: var(--second-text);
+        width: 265px;
+    }
+    .features_block .container h2 span{
+        display: none;
+    }
+    .features_block .container article{
+        flex-direction: column;
+    }
+    .features_block .container article nav{
+        margin-bottom: 80px;
+    }
+    .features_block .container article nav:last-child{
+        margin-bottom: 0;
+    }
+}
