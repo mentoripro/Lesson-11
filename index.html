@@ -10,8 +10,27 @@
       href="https://fonts.cdnfonts.com/css/graphik-trial"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   </head>
   <body>
+    <section class="mobile_block">
+      <div class="container">
+        <header>
+          <a href="index.html">
+            <img src="img/logo.svg" alt="logo" />
+          </a>
+          <i class="fa-solid fa-xmark closeIconMenu"></i>
+        </header>
+        <menu>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Product</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </menu>
+        <a href="tel:+70000000000000000"><i class="fa-solid fa-phone"></i> +7 000 000 00 00</a>
+      </div>
+    </section>
     <section class="main_block">
       <div class="container">
         <header>
@@ -92,9 +111,21 @@
     </section>
 
     <!--------------- Video ------------->
-    <section class="video_block">
+    <section class="video_block"></section>
 
-    </section>
 
+    <script>
+      const sp = document.querySelector('.sp')
+      const mobileBlock = document.querySelector('.mobile_block')
+      const xMark = document.querySelector('.closeIconMenu')
+      sp.addEventListener('click', ()=>{
+        mobileBlock.style.right = 0;
+        mobileBlock.style.opacity = 1;
+      })
+      xMark.addEventListener('click', ()=>{
+        mobileBlock.style.right = '-100%';
+        mobileBlock.style.opacity = 0;
+      })
+    </script>
   </body>
 </html>
